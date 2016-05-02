@@ -1,5 +1,5 @@
 
-[[File:Dessous3D.png|600px|thumb|projection 3D du dessin de la carte sous Kicad (cliquez sur la photo pour agrandir)]]
+[[File:http://wiki.electrolab.fr/images/thumb/e/e1/Dessous3D.png/600px-Dessous3D.png|600px|thumb|projection 3D du dessin de la carte sous Kicad (cliquez sur la photo pour agrandir)]]
 
 
 == C’est quoi, le P0wArduino ?==
