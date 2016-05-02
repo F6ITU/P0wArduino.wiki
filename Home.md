@@ -64,6 +64,7 @@ Alimentation 7 à 12 Vcc pour la logique, 3 à 50Vcc pour la section "puissance"
 Toutes les entrées et sorties se font sur des connecteurs standard Molex série « kk » avec détrompeur (inversion de polarité impossible une fois les fils sertis)
 
 ==Comment le P0wArduino ?==
+
 Il y a deux moyens d’utiliser P0wArduino :
 
 -	'''Le mode Débutant''', qui consiste à monter la totalité des composants sur la carte, insérer un Arduino Nano sur le support du shield, de brancher en entrée et en sortie les capteurs et actuateurs que l’on souhaite (en utilisant des connecteurs « housing » Molex kk) et se lancer dans l’apprentissage de la programmation. 
